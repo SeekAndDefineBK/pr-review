@@ -1,6 +1,6 @@
 ---
 name: pr-review
-description: Guides a software engineer through a structured PR review using a PR description markdown file and git diff. Presents an opening table of questions for the PR author, works through them conversationally, and produces a closing table of pasteable GitHub comments. Invoke with `/pr-review [pr-file.md] [optional: additional-doc.md ...]`.
+description: "Guides a software engineer through a structured PR review using a PR description markdown file and git diff. Presents an opening table of questions for the PR author, works through them conversationally, and produces a closing table of pasteable GitHub comments. Invoke with `/pr-review [pr-file.md] [optional: additional-doc.md ...]`."
 ---
 
 ## Invocation
